@@ -22,7 +22,7 @@
   cmd /c copy /b bus-stop-0-v0.9.0-test.zip.001+bus-stop-0-v0.9.0-test.zip.002 bus-stop-0-v0.9.0-test.zip
   ```
 
-합쳐진 원본 ZIP은 `105,560,624 bytes` (`100.67 MiB MiB` · `139개 파일`)이며 MD5는 `b520cc2fbe0e57337b59d5a8b074ff46` 입니다.
+합쳐진 원본 ZIP은 `105,560,624 bytes` (`100.67 MiB` · `139개 파일`)이며 MD5는 `b520cc2fbe0e57337b59d5a8b074ff46` 입니다.
 
 ### 체크섬 (SHA-256)
 | 파일 | SHA-256 |
